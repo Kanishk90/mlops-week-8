@@ -1,0 +1,14 @@
+artifact_uri: file:///home/jupyter/week8/mlruns/100286437618432917/125425b9a2094f81880bacdd337a61e8/artifacts
+end_time: 1763314633029
+entry_point_name: ''
+experiment_id: '100286437618432917'
+lifecycle_stage: active
+run_id: 125425b9a2094f81880bacdd337a61e8
+run_name: poison_5pct
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763314628907
+status: 3
+tags: []
+user_id: jupyter

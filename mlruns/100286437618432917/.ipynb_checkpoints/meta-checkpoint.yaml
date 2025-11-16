@@ -1,0 +1,6 @@
+artifact_location: file:///home/jupyter/week8/mlruns/100286437618432917
+creation_time: 1763314612761
+experiment_id: '100286437618432917'
+last_update_time: 1763314612761
+lifecycle_stage: active
+name: iris_data_poisoning

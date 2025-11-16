@@ -1,0 +1,10 @@
+artifact_location: file:///home/jupyter/week8/mlruns/100286437618432917/models/m-8c5964d805354bdd901729f324792c56/artifacts
+creation_timestamp: 1763314636700
+experiment_id: '100286437618432917'
+last_updated_timestamp: 1763314639783
+model_id: m-8c5964d805354bdd901729f324792c56
+model_type: null
+name: model
+source_run_id: 05aed8503b2d4a339a1ab12c3c92ad79
+status: 2
+status_message: null
